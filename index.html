@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Monthly Dickens | Great Novels in Serial Form</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Playfair+Display:wght@900&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --newsprint: #f4f1ea;
+            --ink: #121212;
+            --column-border: #333;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            background-color: #444;
+            font-family: 'Libre Baskerville', serif;
+            color: var(--ink);
+            line-height: 1.5;
+        }
+
+        .broadside-container {
+            background-color: var(--newsprint);
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 40px;
+            border: 2px solid #222;
+            box-shadow: 0 0 50px rgba(0,0,0,0.5);
+        }
+
+        /* Newspaper Masthead */
+        header {
+            text-align: center;
+            border-bottom: 5px solid var(--ink);
+            margin-bottom: 30px;
+            padding-bottom: 10px;
+        }
+
+        .top-bar {
+            display: flex;
+            justify-content: space-between;
+            border-bottom: 1px solid var(--ink);
+            font-family: 'Libre Baskerville', serif;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            padding-bottom: 5px;
+        }
+
+        h1 {
+            font-family: 'UnifrakturMaguntia', cursive; /* Gothic/Old English style */
+            font-size: 5rem;
+            margin: 10px 0;
+            letter-spacing: -2px;
+        }
+
+        .tagline {
+            font-size: 1.1rem;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        /* The Serial Content Section */
+        .main-content {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 30px;
+            border-bottom: 3px solid var(--ink);
+            padding-bottom: 30px;
+        }
+
+        .feature-story {
+            border-right: 1px solid #ccc;
+            padding-right: 30px;
+        }
+
+        h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            margin-bottom: 15px;
+            text-align: center;
+            text-transform: uppercase;
+        }
+
+        .dropcap {
+            float: left;
+            font-size: 4rem;
+            line-height: 0.8;
+            padding-top: 4px;
+            padding-right: 8px;
+            font-family: 'Playfair Display', serif;
+            font-weight: 900;
+        }
+
+        /* Pricing & Subscription Sidebox */
+        .subscription-ledger {
+            background: #e9e5db;
+            padding: 20px;
+            border: 1px solid var(--ink);
+        }
+
+        .subscription-ledger h3 {
+            font-family: 'Playfair Display', serif;
+            text-align: center;
+            border-bottom: 1px solid var(--ink);
+            margin-bottom: 15px;
+        }
+
+        .price-row {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .price-row strong { font-size: 1.4rem; }
+
+        /* Step by Step */
+        .how-to-order {
+            font-size: 0.9rem;
+            margin-top: 20px;
+        }
+
+        .how-to-order ol { padding-left: 15px; }
+        .how-to-order li { margin-bottom: 10px; }
+
+        footer {
+            margin-top: 30px;
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.85rem;
+        }
+
+        .pre-order-ribbon {
+            background: #8b0000;
+            color: white;
+            text-align: center;
+            padding: 5px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        a { color: var(--ink); }
+
+        @media (max-width: 750px) {
+            .main-content { grid-template-columns: 1fr; }
+            .feature-story { border-right: none; padding-right: 0; }
+            h1 { font-size: 3rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="broadside-container">
+        <div class="pre-order-ribbon">PRE-ORDERS NOW ACCEPTED • VOLUME I TO BE RELEASED JUNE 1st</div>
+
+        <header>
+            <div class="top-bar">
+                <span>Freeport, Maine</span>
+                <span>Est. 2026</span>
+                <span>Price: $17.99</span>
+            </div>
+            <h1>The Monthly Dickens</h1>
+            <div class="tagline">Great Works in Installments</div>
+        </header>
+
+        <div class="main-content">
+            <section class="feature-story">
+                <h2>Our Literary Mission</h2>
+                <p><span class="dropcap">I</span>t was the best of times for the reader of classic prose. <strong>The Monthly Dickens</strong> is a revival of the most exciting way to read a book: the Serial. Much like the titans of literature—Dickens, Doyle, and Dostoyevsky—we publish grand novels and short stories in monthly installments.</p>
+                <p>Every thirty days, our subscribers receive a beautifully printed volume containing the next chapters of our ongoing serials. This allows the reader to savor the mystery, debate the plot, and anticipate the next dispatch, just as the original readers of <em>Great Expectations</em> or <em>The Brothers Karamazov</em> did centuries ago.</p>
+            </section>
+
+            <aside class="subscription-ledger">
+                <h3>Subscription Rates</h3>
+                
+                <div class="price-row">
+                    <strong>Monthly: $17.99</strong><br>
+                    <small>+ Shipping Fees</small>
+                </div>
+
+                <div class="price-row" style="border: 2px solid #8b0000; padding: 10px;">
+                    <strong>Annual: $160.99</strong><br>
+                    <small>+ Shipping Fees</small><br>
+                    <em>Our Most Economical Rate</em>
+                </div>
+
+                <div class="how-to-order">
+                    <h4>To Enroll:</h4>
+                    <ol>
+                        <li>Write to <strong>max@mateosian.com</strong> to request a subscription.</li>
+                        <li>Upon confirmation, remit a <strong>Money Order</strong> to our offices.</li>
+                        <li>Monthly dispatches begin June 1st.</li>
+                    </ol>
+                </div>
+            </aside>
+        </div>
+
+        <footer>
+            <div>
+                <strong>Editorial Offices:</strong><br>
+                6 Graymalkin Pl, Freeport, ME 04032
+            </div>
+            <div>
+                <strong>Contact:</strong><br>
+                <a href="mailto:max@mateosian.com">max@mateosian.com</a><br>
+                207-815-8916
+            </div>
+        </footer>
+    </div>
+
+</body>
+</html>
